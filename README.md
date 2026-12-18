@@ -3,7 +3,7 @@
 
 |               |             |
 | -----------   | -----------    |
-| Autor         | [Matheus Santos](https://www.linkedin.com/in/mathsantos94/) |
+| Autor         | [Matheus Santos](https://www.linkedin.com/in/matheus-santos94/) |
 | Modelo        | Risco de crédito    |
 | Linguagem    | Python    |
 | EDA | [Notebook](notebooks/eda.ipynb) |
@@ -195,7 +195,7 @@ deactivate
 
 Portfólio: https://www.matheussantos.com.br/
 
-Linkedin: https://www.linkedin.com/in/mathsantos94/
+Linkedin: https://www.linkedin.com/in/matheus-santos94/
 
 Github:https://github.com/Mathsnts18
 
